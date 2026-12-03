@@ -1,0 +1,4 @@
+- Subject names and codes: provided by the student, not verified against gtu.ac.in by this build.
+- Management Accounting 8-step plan and college paper pattern: provided by the student (faculty/college).
+- PYQ: links only to https://www.gtu.ac.in/student-corner/examination/question-paper-repository and https://previousyearquestions.app/gtu/mba/. No papers accessed.
+- Formulas and practice questions: general knowledge, written for practice.
